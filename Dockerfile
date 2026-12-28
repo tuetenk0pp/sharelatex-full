@@ -1,4 +1,4 @@
-FROM sharelatex/sharelatex:6.3.4
+FROM sharelatex/sharelatex:6.4.2
 
 SHELL ["/bin/bash", "-cx"]
 
